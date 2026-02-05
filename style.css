@@ -1,0 +1,189 @@
+body {
+    
+  margin: 0;
+  padding: 0;
+      font-family:Arial, Helvetica, sans-serif
+}
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5px 25px;
+}
+.top img {
+  width: 30px;
+  height: 30px;
+}
+.icon {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.search {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.search input {
+  background-color: white;
+  padding: 13px 380px 14px 10px;
+  border: 1px solid gray;
+  border-radius: 50px 0 0 50px;
+  font-size: 16px;
+  color: gray;
+}
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.profile button {
+  display: flex;
+  align-items: center;
+  border-radius: 50px;
+  border: none;
+  gap: 5px;
+  padding: 0 10px;
+}
+.container {
+  display: flex;
+     margin: 0;
+    padding: 0;
+}
+.left {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  gap: 20px;
+  padding: 20px 10px;
+}
+.left p {
+  font-size: 12px;
+  margin: 0;
+  padding: 0;
+}
+.left img {
+  width: 33px;
+  height: 35px;
+
+}
+.mini {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+ 
+}
+.leftt img{
+  width: 40px;
+}
+.buttons{
+    display: flex;
+    gap: 10px;
+}
+.buttons p{
+    background-color: rgb(241, 241, 241);
+    padding: 7px 10px;
+    border-radius: 10px;
+    font-weight: 600;
+}
+.buttons p:hover{
+    background-color: black;
+    color: white;
+}
+.videos{
+   display: flex;
+   flex-direction: column;
+    gap: 50px;
+}
+.box{
+    gap: 5px;
+}
+.box img{
+    width: 450px;
+    
+}
+.text img{
+    width: 10px;
+    height: 20px;
+}
+.birinshi{
+    gap: 15px;
+    display: flex;
+}
+.text{
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+}
+.tochka p{
+    margin: 0;
+    color: gray;
+    font-size: 15px;
+    padding: 0;
+}
+.left {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  padding: 20px 10px;
+}
+.itakturgan {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 25px;
+}
+.itakturgan.active {
+  display: none;
+}
+.itakturgan p {
+  font-size: 12px;
+  margin: 0;
+  padding: 0;
+}
+.left img {
+  width: 33px;
+  height: 35px;
+}
+.mini {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+shygatyn {
+  display: none;
+}
+
+.glavnaya {
+  display: flex;
+  flex-direction: column;
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgb(202, 202, 202);
+
+  padding-left: 13px;
+}
+.size {
+  font-size: 16px !important;
+  font-weight: bold;
+}
+.mini-box {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding-right: 14px;
+  border-radius: 20px;
+}
+
+.mini-box p {
+  font-size: 14px;
+}
+.hidden{
+  display: none;
+
+}
